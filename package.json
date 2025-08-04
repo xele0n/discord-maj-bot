@@ -1,0 +1,23 @@
+{
+  "name": "discord-maj-bot",
+  "version": "1.0.0",
+  "description": "Discord bot for monitoring XenForo forum topics",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "axios": "^1.6.2",
+    "cheerio": "^1.0.0-rc.12",
+    "node-cron": "^3.0.3",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "keywords": ["discord", "bot", "xenforo", "forum", "monitor"],
+  "author": "",
+  "license": "MIT"
+} 
